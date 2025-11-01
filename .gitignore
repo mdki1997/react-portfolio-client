@@ -1,0 +1,44 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies
+node_modules
+
+# Build output
+dist
+dist-ssr
+
+# Environment variables - IMPORTANT FOR SECURITY
+# This prevents your secret keys from being uploaded to GitHub
+.env
+.env.local
+.env.*.local
+*.local
+
+# Editor directories and files
+# Keep team-shared VS Code extension recommendations
+.vscode/*
+!.vscode/extensions.json
+
+# Other editor files
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# The user's rule below is kept, though it might be a typo for README.md
+.README.md
+src/firebase/config.js
+
+# Ignore cleanup tools and temporary secret files
+bfg-*.jar
+secrets.txt
